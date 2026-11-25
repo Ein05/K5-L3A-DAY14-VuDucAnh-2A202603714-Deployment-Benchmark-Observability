@@ -193,7 +193,10 @@ def main():
 
     regressions = []
     if args.baseline:
-        regressions = compare_with_baseline(report, json.loads(Path(args.baseline).read_text()))
+        regressions = compare_with_baseline(
+            report,
+            json.loads(Path(args.baseline).read_text(encoding="utf-8")),
+        )
 
     gate_ok = report["accuracy"] >= args.min_accuracy and not regressions
     print("─" * 58)
@@ -205,7 +208,9 @@ def main():
                               "passed": gate_ok}
     if args.out:
         Path(args.out).parent.mkdir(parents=True, exist_ok=True)
-        Path(args.out).write_text(json.dumps(report, indent=2, ensure_ascii=False))
+        Path(args.out).write_text(
+            json.dumps(report, indent=2, ensure_ascii=False), encoding="utf-8"
+        )
         print(f"💾 Đã lưu report: {args.out}")
 
     raise SystemExit(0 if gate_ok else 1)

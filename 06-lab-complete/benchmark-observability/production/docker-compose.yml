@@ -69,6 +69,7 @@ services:
     volumes:
       - ./prometheus/prometheus.yml:/etc/prometheus/prometheus.yml:ro
       - ./prometheus/alert_rules.yml:/etc/prometheus/alert_rules.yml:ro
+      - ./prometheus/alert_rules_test.yml:/etc/prometheus/alert_rules_test.yml:ro
     networks: [obs_net]
 
   # ──────────────────────────────────────
