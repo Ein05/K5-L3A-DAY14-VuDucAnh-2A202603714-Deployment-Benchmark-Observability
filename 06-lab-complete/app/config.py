@@ -1,7 +1,7 @@
 """
 Config — 12-Factor: mọi cấu hình đọc từ biến môi trường.
 
-TODO (tiêu chí 9 — Config từ environment variables):
+Environment configuration (tiêu chí 9):
   • Đọc các biến sau từ môi trường, có giá trị mặc định hợp lý khi chạy local:
       PORT, ENVIRONMENT, AGENT_API_KEY, REDIS_URL,
       RATE_LIMIT_PER_MINUTE, DAILY_BUDGET_USD (hoặc MONTHLY_BUDGET_USD)

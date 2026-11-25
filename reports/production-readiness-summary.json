@@ -1,0 +1,9 @@
+{
+  "measured_at_utc": "2026-11-26T14:28:53.114936+00:00",
+  "host_exit_code": 1,
+  "linux_exit_code": 1,
+  "host": "Windows: 40/40 available checks; SIGTERM skipped by official checker",
+  "linux": "Linux: 37/37 non-Docker checks, including in-flight SIGTERM",
+  "combined_all_checks_verified": true,
+  "single_official_PASS_12_of_12": false
+}

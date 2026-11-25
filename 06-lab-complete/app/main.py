@@ -1,10 +1,8 @@
 """
-Production AI Agent — Part 6 Final Project (bản khung)
+Production AI Agent — Part 6 Final Project.
 
-Hoàn thành các TODO để đạt đủ 12 tiêu chí trong README.md, rồi kiểm tra:
-    python check_production_ready.py
-
-Bản khung này chạy được (uvicorn app.main:app) nhưng chưa đạt tiêu chí nào.
+Run with uvicorn app.main:app. Uvicorn drains in-flight requests on SIGTERM;
+the lifespan shutdown hook runs after those requests finish.
 """
 import json
 import logging

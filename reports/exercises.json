@@ -1,0 +1,129 @@
+{
+  "measured_at_utc": "2026-11-26T14:26:39.718762+00:00",
+  "part1": {
+    "status": 200,
+    "headers": {
+      "content-type": "application/json"
+    },
+    "body": {
+      "answer": "Đây là câu trả lời từ AI agent (mock). Trong production, đây sẽ là response từ OpenAI/Anthropic."
+    }
+  },
+  "part1_production": {
+    "/health": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "status": "ok",
+        "uptime_seconds": 0.2,
+        "version": "1.0.0",
+        "environment": "development",
+        "timestamp": "2026-11-26T14:26:42.100198+00:00"
+      }
+    },
+    "/ready": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "ready": true
+      }
+    }
+  },
+  "part4_api_key": {
+    "missing": {
+      "status": 401,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "detail": "Missing API key. Include header: X-API-Key: <your-key>"
+      }
+    },
+    "valid": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "question": "Hello",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé."
+      }
+    }
+  },
+  "part4_jwt": {
+    "missing": {
+      "status": 401,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "detail": "Authentication required. Include: Authorization: Bearer <token>"
+      }
+    },
+    "valid": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "question": "Hello",
+        "answer": "Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.",
+        "usage": {
+          "requests_remaining": 9,
+          "budget_remaining_usd": 1.6e-05
+        }
+      }
+    },
+    "limited": {
+      "status": 429,
+      "headers": {
+        "x-ratelimit-limit": "10",
+        "retry-after": "59",
+        "content-type": "application/json"
+      },
+      "body": {
+        "detail": {
+          "error": "Rate limit exceeded",
+          "limit": 10,
+          "window_seconds": 60,
+          "retry_after_seconds": 59
+        }
+      }
+    },
+    "burst_status_codes_after_first": [
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      200,
+      429
+    ],
+    "usage": {
+      "status": 200,
+      "headers": {
+        "content-type": "application/json"
+      },
+      "body": {
+        "user_id": "student",
+        "date": "2026-11-26",
+        "requests": 10,
+        "input_tokens": 38,
+        "output_tokens": 300,
+        "cost_usd": 0.000186,
+        "budget_usd": 1.0,
+        "budget_remaining_usd": 0.999814,
+        "budget_used_pct": 0.0
+      }
+    }
+  },
+  "quality_gate_regression_exit_code": 1,
+  "question_length_histogram": "PASS: one ask increments count to 1"
+}

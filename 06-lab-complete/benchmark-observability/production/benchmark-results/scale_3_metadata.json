@@ -1,0 +1,42 @@
+{
+  "started_at_utc": "2026-11-26T14:26:15.694653+00:00",
+  "replicas": 3,
+  "before": [
+    "e2533b11ba72ead8f1b5db55260fe2fb00a06066eab421a207bca513e9359c5d",
+    "200c541ae228c0879162a018a543e1400ae02ef445b9caadff8bd0c078499792",
+    "b3fac4ecc134a9351f27641e84ae77d1977eb10182f156c0a563968d17fc23dd"
+  ],
+  "after": [
+    "e2533b11ba72ead8f1b5db55260fe2fb00a06066eab421a207bca513e9359c5d",
+    "200c541ae228c0879162a018a543e1400ae02ef445b9caadff8bd0c078499792",
+    "b3fac4ecc134a9351f27641e84ae77d1977eb10182f156c0a563968d17fc23dd"
+  ],
+  "users": 100,
+  "duration_seconds": 120,
+  "command": [
+    "docker",
+    "compose",
+    "-p",
+    "k5-day14-observability",
+    "run",
+    "--rm",
+    "--no-deps",
+    "locust",
+    "-f",
+    "/mnt/locust/locustfile.py",
+    "--host",
+    "http://nginx",
+    "--headless",
+    "-u",
+    "100",
+    "-r",
+    "10",
+    "-t",
+    "2m",
+    "--only-summary",
+    "--csv",
+    "/mnt/results/scale_3"
+  ],
+  "exit_code": 1,
+  "replica_count_verified": true
+}

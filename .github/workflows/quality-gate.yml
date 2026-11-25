@@ -1,0 +1,50 @@
+name: Production readiness and quality gate
+on: [push, pull_request]
+
+jobs:
+  production-readiness:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 06-lab-complete
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - run: python check_production_ready.py
+
+  eval-quality:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: 06-lab-complete/benchmark-observability/develop
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install -r requirements.txt
+      - name: Start v2 and wait for health
+        env:
+          AGENT_VERSION: v2
+          PORT: '8002'
+          MOCK_ERROR_RATE: '0'
+        run: |
+          python app.py > /tmp/day14-eval.log 2>&1 &
+          for n in $(seq 1 30); do
+            curl -fsS http://127.0.0.1:8002/health && exit 0
+            sleep 1
+          done
+          cat /tmp/day14-eval.log
+          exit 1
+      - name: Block when accuracy falls or any baseline question regresses
+        run: >-
+          python eval/run_eval.py --url http://127.0.0.1:8002 --min-accuracy 1.0
+          --baseline reports/eval_v2_fixed.json --out reports/eval_ci.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evaluation-report
+          path: 06-lab-complete/benchmark-observability/develop/reports/eval_ci.json

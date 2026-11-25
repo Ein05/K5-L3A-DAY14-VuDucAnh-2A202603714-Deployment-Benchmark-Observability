@@ -1,0 +1,702 @@
+[
+  {
+    "name": "A",
+    "started_at_utc": "2026-11-26T14:28:55.465473+00:00",
+    "environment": {
+      "MOCK_ERROR_RATE": "0.2",
+      "MOCK_SLOW_RATE": "0.03"
+    },
+    "measurement_origin": "before docker compose up recreates agents",
+    "poll_interval_s": 5,
+    "first_firing_s": {
+      "LLMCostBurnRateHigh": 5.4,
+      "AgentHighErrorRate": 101.0
+    },
+    "http_status_counts": {
+      "502": 9600,
+      "503": 1618,
+      "200": 6594
+    },
+    "observations": [
+      {
+        "elapsed_s": 5.4,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.15/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.149692458301966e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 10.5,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.15/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.1471811884874015e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 15.6,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.9:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.9:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.9:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.8:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.8:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.8:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.4:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.4:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.4:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.11/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.111928999025433e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 20.7,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.4:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.4:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.4:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.9:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.9:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.9:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.8:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.8:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.8:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.01/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.0130193601411905e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 25.8,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.4:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.4:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.4:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.9:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.9:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.9:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.8:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.8:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.8:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.88/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.879826120286696e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 30.8,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentInstanceDown",
+              "instance": "172.20.0.4:8000",
+              "job": "agent",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Prometheus kh\u00f4ng g\u1ecdi \u0111\u01b0\u1ee3c /metrics c\u1ee7a 172.20.0.4:8000 trong 30s",
+              "summary": "Instance agent 172.20.0.4:8000 kh\u00f4ng scrape \u0111\u01b0\u1ee3c"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:02.401817116Z",
+            "value": "0e+00"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.75/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.745988611275944e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 35.8,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.63/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.630913484764811e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 40.8,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 12.3% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.2301642044844541e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.59/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.589823147041939e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 45.8,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 17.29% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.7290361929048476e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.66/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.659008167402315e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 50.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 18.45% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.84451185793835e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.73/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.7301740970230375e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 55.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 18.89% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.888888888888889e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.84/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.844604163772117e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 60.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.55% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.954916439953362e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.92/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.92403993148648e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 65.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.33% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.9330976821314158e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $5.99/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "5.993773320810282e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 70.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.47% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.946875430780576e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.08/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.084348774397745e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 75.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.8% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.9802573266562562e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.17/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.16675255278809e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 80.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 20.13% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "2.0133669214996405e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.17/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.171133328584546e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 85.9,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.85% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.9853120446301156e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.22/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.221058345787403e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 91.0,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.32/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.324930824696914e+00"
+          },
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.53% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.9534095141267938e-01"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 96.0,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.38% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "pending",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.937911574430229e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.43/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.433273782560726e+00"
+          }
+        ]
+      },
+      {
+        "elapsed_s": 101.0,
+        "alerts": [
+          {
+            "labels": {
+              "alertname": "AgentHighErrorRate",
+              "severity": "critical"
+            },
+            "annotations": {
+              "description": "Error rate hi\u1ec7n t\u1ea1i: 19.62% (SLO: < 5%)",
+              "summary": "Error rate /ask v\u01b0\u1ee3t 5%"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:29:27.401817116Z",
+            "value": "1.9624629568653276e-01"
+          },
+          {
+            "labels": {
+              "alertname": "LLMCostBurnRateHigh",
+              "severity": "warning"
+            },
+            "annotations": {
+              "description": "T\u1ed1c \u0111\u1ed9 chi ti\u00eau hi\u1ec7n t\u1ea1i: $6.47/gi\u1edd",
+              "summary": "Chi ph\u00ed LLM \u0111ang v\u01b0\u1ee3t $2/gi\u1edd"
+            },
+            "state": "firing",
+            "activeAt": "2026-11-26T14:21:57.571501534Z",
+            "value": "6.472566805146655e+00"
+          }
+        ]
+      }
+    ]
+  }
+]

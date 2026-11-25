@@ -1,0 +1,75 @@
+#1 [internal] load local bake definitions
+#1 reading from stdin 677B done
+#1 DONE 0.0s
+
+#2 [internal] load build definition from Dockerfile
+#2 transferring dockerfile: 3.36kB 0.0s done
+#2 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [internal] load metadata for docker.io/library/python:3.11-slim
+#3 DONE 2.2s
+
+#5 [internal] load .dockerignore
+#5 transferring context: 486B done
+#5 DONE 0.0s
+
+#6 [builder 1/5] FROM docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c
+#6 resolve docker.io/library/python:3.11-slim@sha256:61e01f72680f86a5279ad510818ab7b2ee9f049822589d4e34e33e044360356c 0.0s done
+#6 DONE 0.0s
+
+#7 [internal] load build context
+#7 transferring context: 237B done
+#7 DONE 0.0s
+
+#8 [builder 3/5] RUN apt-get update && apt-get install -y     gcc     libpq-dev     && rm -rf /var/lib/apt/lists/*
+#8 CACHED
+
+#9 [runtime 6/8] RUN mkdir -p /app/utils
+#9 CACHED
+
+#10 [builder 5/5] RUN pip install --no-cache-dir --user -r requirements.txt
+#10 CACHED
+
+#11 [builder 2/5] WORKDIR /app
+#11 CACHED
+
+#12 [runtime 3/8] WORKDIR /app
+#12 CACHED
+
+#13 [builder 4/5] COPY 02-docker/production/requirements.txt .
+#13 CACHED
+
+#14 [runtime 5/8] COPY 02-docker/production/main.py .
+#14 CACHED
+
+#15 [runtime 2/8] RUN groupadd -r appuser && useradd -r -g appuser appuser
+#15 CACHED
+
+#16 [runtime 7/8] COPY utils/mock_llm.py /app/utils/mock_llm.py
+#16 CACHED
+
+#17 [runtime 4/8] COPY --from=builder /root/.local /home/appuser/.local
+#17 CACHED
+
+#18 [runtime 8/8] RUN chown -R appuser:appuser /app
+#18 CACHED
+
+#19 exporting to image
+#19 exporting layers done
+#19 exporting manifest sha256:f6108f88d3be9e3b9ba4338d313c2c98a8779c3f9ae2f244f87be905ee99e488 0.0s done
+#19 exporting config sha256:92133a1cb014fbe58205f62fe93b0c79f94af3592d0f8d6d56e470fd472b8712 0.0s done
+#19 exporting attestation manifest sha256:bd8c230a1dfae7cecacd712c39dc3a79b1d5844866988ecf19d9f0c113b7e1c6
+#19 exporting attestation manifest sha256:bd8c230a1dfae7cecacd712c39dc3a79b1d5844866988ecf19d9f0c113b7e1c6 0.0s done
+#19 exporting manifest list sha256:bda7bb3b62942e04bc0e3baa934018fc1ac00c064f317ec78d5ca9b4c09ed036 0.0s done
+#19 naming to docker.io/library/k5-day14-part2-agent:latest done
+#19 unpacking to docker.io/library/k5-day14-part2-agent:latest 0.0s done
+#19 DONE 0.1s
+
+#20 resolving provenance for metadata file
+#20 DONE 0.0s

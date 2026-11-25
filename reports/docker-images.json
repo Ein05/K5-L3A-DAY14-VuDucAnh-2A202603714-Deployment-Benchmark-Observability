@@ -1,0 +1,27 @@
+{
+  "docker": {
+    "NCPU": 8,
+    "MemTotal": 8262385664,
+    "ServerVersion": "29.8.1",
+    "OSType": "linux"
+  },
+  "develop": {
+    "image": "k5-day14-part2-develop:local",
+    "bytes": 1667783928,
+    "mib": 1590.52,
+    "http_response": {
+      "status": 200,
+      "body": "{\"answer\":\"Agent đang hoạt động tốt! (mock response) Hỏi thêm câu hỏi đi nhé.\"}"
+    }
+  },
+  "production": {
+    "image": "k5-day14-part2-production:local",
+    "bytes": 239815569,
+    "mib": 228.71,
+    "http_response": {
+      "status": 200,
+      "body": "{\"status\":\"ok\",\"uptime_seconds\":0.3,\"version\":\"2.0.0\",\"timestamp\":\"2026-11-26T14:31:30.957809\"}"
+    }
+  },
+  "reduction_pct": 85.62
+}

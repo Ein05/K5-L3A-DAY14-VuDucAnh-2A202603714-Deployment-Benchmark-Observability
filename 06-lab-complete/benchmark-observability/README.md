@@ -304,7 +304,7 @@ curl -i http://localhost:8080/metrics   # → 404: /metrics không public ra ngo
 **Headless** (cho benchmark có số liệu lưu lại):
 
 ```bash
-docker compose run --rm locust -f /mnt/locust/locustfile.py --host http://nginx \
+docker compose run --rm --no-deps locust -f /mnt/locust/locustfile.py --host http://nginx \
   --headless -u 30 -r 5 -t 2m --csv /mnt/results/v2_2replicas
 # Kết quả: benchmark-results/v2_2replicas_stats.csv
 ```

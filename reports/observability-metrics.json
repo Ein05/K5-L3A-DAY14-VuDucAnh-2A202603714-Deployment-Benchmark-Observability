@@ -1,0 +1,123 @@
+{
+  "avg_seconds": {
+    "query": "sum(rate(http_request_duration_seconds_sum{job=\"agent\",route=\"/ask\"}[1m])) / sum(rate(http_request_duration_seconds_count{job=\"agent\",route=\"/ask\"}[1m]))",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1795703845.519,
+              "0.6383480307430678"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "p95_seconds": {
+    "query": "histogram_quantile(0.95,sum by(le)(rate(http_request_duration_seconds_bucket{job=\"agent\",route=\"/ask\"}[1m])))",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1795703845.534,
+              "1.9155115993100194"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rps_by_instance": {
+    "query": "sum by(instance)(rate(http_requests_total{job=\"agent\",route=\"/ask\"}[1m]))",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "instance": "172.20.0.4:8000"
+            },
+            "value": [
+              1795703845.541,
+              "15.328666242385669"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "172.20.0.9:8000"
+            },
+            "value": [
+              1795703845.541,
+              "15.219288675540042"
+            ]
+          },
+          {
+            "metric": {
+              "instance": "172.20.0.8:8000"
+            },
+            "value": [
+              1795703845.541,
+              "15.111288914751238"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "tokens_per_second": {
+    "query": "sum by(type)(rate(llm_tokens_total{job=\"agent\"}[1m]))",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {
+              "type": "input"
+            },
+            "value": [
+              1795703845.547,
+              "3517.452740726454"
+            ]
+          },
+          {
+            "metric": {
+              "type": "output"
+            },
+            "value": [
+              1795703845.547,
+              "1984.2041101533844"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "question_histogram_count": {
+    "query": "sum(agent_question_length_chars_count{job=\"agent\"})",
+    "response": {
+      "status": "success",
+      "data": {
+        "resultType": "vector",
+        "result": [
+          {
+            "metric": {},
+            "value": [
+              1795703845.554,
+              "13958"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

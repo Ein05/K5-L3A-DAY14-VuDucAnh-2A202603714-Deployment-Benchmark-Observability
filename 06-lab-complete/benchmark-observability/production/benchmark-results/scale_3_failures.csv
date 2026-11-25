@@ -1,8 +1,2 @@
 Method,Name,Error,Occurrences,First Seen,Last Seen
-POST,/ask,"gaierror(-3, 'Temporary failure in name resolution')",4,2026-11-26T14:06:23Z,2026-11-26T14:06:23Z
-GET,/health,"gaierror(-2, 'Name or service not known')",1,2026-11-26T14:06:19Z,2026-11-26T14:06:19Z
-POST,/ask,"ConnectionRefusedError(111, 'Connection refused')",132,2026-11-26T14:06:13Z,2026-11-26T14:06:15Z
-GET,/health,"gaierror(-3, 'Temporary failure in name resolution')",1,2026-11-26T14:06:23Z,2026-11-26T14:06:23Z
-POST,/ask,HTTPError('503 Server Error: Service Unavailable for url: /ask'),22,2026-11-26T14:05:28Z,2026-11-26T14:06:13Z
-GET,/health,"ConnectionRefusedError(111, 'Connection refused')",10,2026-11-26T14:06:13Z,2026-11-26T14:06:14Z
-POST,/ask,"gaierror(-2, 'Name or service not known')",7,2026-11-26T14:06:19Z,2026-11-26T14:06:25Z
+POST,/ask,HTTPError('503 Server Error: Service Unavailable for url: /ask'),69,2026-11-26T14:26:24Z,2026-11-26T14:28:15Z

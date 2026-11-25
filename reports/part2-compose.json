@@ -1,0 +1,17 @@
+{
+  "health": {
+    "status": 200,
+    "body": {
+      "status": "ok",
+      "uptime_seconds": 0.6,
+      "version": "2.0.0",
+      "timestamp": "2026-11-26T14:36:49.285555"
+    }
+  },
+  "ask": {
+    "status": 200,
+    "body": {
+      "answer": "Container là cách đóng gói app để chạy ở mọi nơi. Build once, run anywhere!"
+    }
+  }
+}
